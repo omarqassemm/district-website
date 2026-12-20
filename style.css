@@ -113,6 +113,30 @@ body {
     background-color: #72543B;
 }
 
+@media (max-width: 768px) {
+    .hero {
+        display: grid;
+        gap: 24px;
+        min-height: 0;
+        padding: 24px 5% 36px;
+    }
+
+    .hero-image img {
+        height: auto;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(32px, 7vw, 48px);
+        margin-bottom: 10px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        letter-spacing: 3px;
+        margin-bottom: 20px;
+    }
+}
+
 /* FEATURED PRODUCTS */
 
 .featured-products {
