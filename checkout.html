@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | DISTRICT</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .checkout-page {
+            background: #F3EDE3;
+            min-height: 80vh;
+            padding: 60px 7%;
+        }
+
+        .checkout-container {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 45px;
+        }
+
+        .checkout-title {
+            color: #493321;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .checkout-subtitle {
+            color: #888;
+            font-size: 13px;
+            margin-bottom: 35px;
+        }
+
+        .checkout-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .checkout-field {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .checkout-field.full {
+            grid-column: 1 / -1;
+        }
+
+        .checkout-field label {
+            color: #493321;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        .checkout-field input,
+        .checkout-field textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 15px;
+            border: 1px solid #D8D0C5;
+            background: white;
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .checkout-field input:focus,
+        .checkout-field textarea:focus {
+            border-color: #493321;
+        }
+
+        .checkout-field textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+
+        .payment-box {
+            margin-top: 30px;
+            padding: 20px;
+            border: 1px solid #D8D0C5;
+            color: #493321;
+        }
+
+        .payment-box label {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .checkout-total {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #D8D0C5;
+            color: #493321;
+            font-weight: bold;
+        }
+
+        .confirm-order {
+            width: 100%;
+            margin-top: 25px;
+            padding: 18px;
+            background: #493321;
+            color: white;
+            border: none;
+            letter-spacing: 2px;
+            cursor: pointer;
+        }
+
+        #checkout-message {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        @media(max-width: 600px) {
+            .checkout-container {
+                padding: 25px 18px;
+            }
+
+            .checkout-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .checkout-field.full {
+                grid-column: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navigation">
+            <a href="index.html">HOME</a>
+            <a href="shop.html">SHOP</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+
+            <a href="index.html" class="logo">
+                <img src="images/district-logo.png" alt="DISTRICT">
+            </a>
+
+            <a href="cart.html">CART</a>
+            <a href="my-account.html">MY ACCOUNT</a>
+        </nav>
+    </header>
+
+    <main class="checkout-page">
+        <div class="checkout-container">
+
+            <h1 class="checkout-title">CHECKOUT</h1>
+
+            <p class="checkout-subtitle">
+                COMPLETE YOUR ORDER WITH DISTRICT.
+            </p>
+
+            <form id="checkout-form">
+
+                <div class="checkout-grid">
+
+                    <div class="checkout-field">
+                        <label>FULL NAME</label>
+                        <input type="text" id="customer-name"
+                            placeholder="Your full name" required>
+                    </div>
+
+                    <div class="checkout-field">
+                        <label>PHONE NUMBER</label>
+                        <input type="tel" id="customer-phone"
+                            placeholder="01XXXXXXXXX" required>
+                    </div>
+
+                    <div class="checkout-field full">
+                        <label>DELIVERY ADDRESS</label>
+                        <textarea id="customer-address"
+                            placeholder="City, area, street, building and apartment"
+                            required></textarea>
+                    </div>
+
+                </div>
+
+                <div class="payment-box">
+                    <strong>PAYMENT METHOD</strong>
+                    <p>CASH ON DELIVERY</p>
+                </div>
+
+                <div class="checkout-total">
+                    <span>ORDER TOTAL</span>
+                    <span id="checkout-total">0 EGP</span>
+                </div>
+
+                <button type="submit" class="confirm-order">
+                    CONFIRM ORDER
+                </button>
+
+                <p id="checkout-message"></p>
+
+            </form>
+
+        </div>
+    </main>
+
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="checkout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | DISTRICT</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .account-page {
+            min-height: 75vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+            background: #F3EDE3;
+        }
+
+        .account-box {
+            width: 100%;
+            max-width: 430px;
+            background: white;
+            padding: 40px;
+        }
+
+        .account-box h1 {
+            color: #493321;
+            text-align: center;
+            letter-spacing: 3px;
+        }
+
+        .account-box p {
+            text-align: center;
+            color: #777;
+        }
+
+        .account-box input {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            box-sizing: border-box;
+        }
+
+        .account-box button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 15px;
+            background: #493321;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .account-switch {
+            text-align: center;
+            margin-top: 20px;
+            cursor: pointer;
+            color: #493321;
+            text-decoration: underline;
+        }
+
+        #account-message {
+            margin-top: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navigation">
+            <a href="index.html">HOME</a>
+            <a href="shop.html">SHOP</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="account.html">MY ACCOUNT</a>
+
+            <a href="index.html" class="logo">
+                <img src="images/district-logo.png" alt="DISTRICT">
+            </a>
+
+            <a href="cart.html">CART</a>
+        </nav>
+    </header>
+
+    <main class="account-page">
+        <div class="account-box">
+
+            <h1 id="form-title">WELCOME BACK</h1>
+            <p id="form-description">
+                Sign in to your DISTRICT account.
+            </p>
+
+            <form id="account-form">
+
+                <input
+                    type="text"
+                    id="full-name"
+                    placeholder="Full Name"
+                    autocomplete="name"
+                    hidden
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    autocomplete="email"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button type="submit" id="submit-button">
+                    SIGN IN
+                </button>
+
+            </form>
+
+            <p class="account-switch" id="switch-form">
+                Create an account
+            </p>
+
+            <p class="account-switch" id="forgot-password">
+                Forgot password?
+            </p>
+
+            <p id="account-message"></p>
+
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="account.js"></script>
+
+</body>
+</html>

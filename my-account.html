@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | DISTRICT</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .my-account-page {
+            background: #F3EDE3;
+            min-height: 75vh;
+            padding: 60px 7%;
+        }
+
+        .account-heading {
+            text-align: center;
+            color: #493321;
+            letter-spacing: 3px;
+            margin-bottom: 40px;
+        }
+
+        .account-dashboard {
+            max-width: 1000px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 25px;
+        }
+
+        .account-panel,
+        .orders-panel {
+            background: white;
+            padding: 30px;
+        }
+
+        .account-panel h2,
+        .orders-panel h2 {
+            color: #493321;
+            letter-spacing: 2px;
+            font-size: 18px;
+        }
+
+        .account-panel p {
+            color: #666;
+            overflow-wrap: anywhere;
+        }
+
+        .logout-button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 20px;
+            background: #493321;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .order-empty {
+            color: #777;
+            padding: 25px 0;
+        }
+
+        .order-item {
+            border-bottom: 1px solid #ddd;
+            padding: 15px 0;
+        }
+
+        .order-item p {
+            color: #666;
+        }
+
+        @media(max-width: 700px) {
+            .account-dashboard {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navigation">
+            <a href="index.html">HOME</a>
+            <a href="shop.html">SHOP</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+
+            <a href="index.html" class="logo">
+                <img src="images/district-logo.png" alt="DISTRICT">
+            </a>
+
+            <a href="cart.html">CART</a>
+            <a href="my-account.html">MY ACCOUNT</a>
+        </nav>
+    </header>
+
+    <main class="my-account-page">
+
+        <h1 class="account-heading">MY ACCOUNT</h1>
+
+        <div class="account-dashboard">
+
+            <section class="account-panel">
+                <h2>PROFILE DETAILS</h2>
+
+                <p id="customer-name">Loading...</p>
+                <p id="customer-email"></p>
+
+                <button class="logout-button" id="logout-button">
+                    LOG OUT
+                </button>
+            </section>
+
+            <section class="orders-panel">
+                <h2>MY ORDERS</h2>
+
+                <div id="customer-orders">
+                    <p class="order-empty">Loading your orders...</p>
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="account-dashboard.js"></script>
+
+</body>
+</html>

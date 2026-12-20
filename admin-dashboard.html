@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DISTRICT | Admin Dashboard</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 35px;
+            background: #F3EDE3;
+            color: #493321;
+            font-family: Arial, sans-serif;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 35px;
+        }
+        h1 { letter-spacing: 5px; }
+        button, select {
+            padding: 12px 18px;
+            border: 1px solid #493321;
+            background: #493321;
+            color: white;
+            cursor: pointer;
+        }
+        select { background: white; color: #493321; }
+        #orders {
+            display: grid;
+            gap: 18px;
+        }
+        .order {
+            background: white;
+            padding: 22px;
+            border: 1px solid #e2d8ca;
+        }
+        .order h2 { margin-top: 0; }
+        .order p { line-height: 1.6; }
+        .order-items {
+            background: #F3EDE3;
+            padding: 12px;
+            white-space: pre-wrap;
+        }
+        .status-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 18px;
+        }
+        #message { margin-bottom: 20px; }
+        @media (max-width: 600px) {
+            body { padding: 18px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DISTRICT ADMIN</h1>
+        <button id="logout-button">LOG OUT</button>
+    </header>
+
+    <p id="message">Loading orders...</p>
+    <main id="orders"></main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="admin-dashboard.js"></script>
+</body>
+</html>

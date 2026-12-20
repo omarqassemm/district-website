@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | DISTRICT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navigation">
+
+            <a href="index.html">HOME</a>
+            <a href="shop.html">SHOP</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="account.html">MY ACCOUNT</a>
+            <a href="index.html" class="logo">
+                <img src="images/district-logo.png" alt="DISTRICT">
+            </a>
+
+            <a href="cart.html" class="cart-icon">CART</a>
+
+        </nav>
+    </header>
+
+    <main class="cart-page">
+
+        <section class="cart-intro">
+            <h1>YOUR CART</h1>
+            <p>YOUR STYLE, YOUR SELECTION.</p>
+        </section>
+
+        <section class="cart-content">
+
+            <div id="cart-items"></div>
+
+            <div class="cart-summary">
+                <h2>ORDER SUMMARY</h2>
+
+                <div class="cart-total">
+                    <span>TOTAL</span>
+                    <span id="cart-total">0 EGP</span>
+                </div>
+
+                
+<button id="checkout-button">
+    PROCEED TO CHECKOUT
+</button>
+
+<div id="checkout-form" hidden>
+    <h2>DELIVERY DETAILS</h2>
+
+    <input type="text" id="customer-name"
+        placeholder="Full Name" required>
+
+    <input type="tel" id="customer-phone"
+        placeholder="Phone Number" required>
+
+    <textarea id="customer-address"
+        placeholder="Full Delivery Address" required></textarea>
+
+    <p>PAYMENT METHOD: CASH ON DELIVERY</p>
+
+    <button id="confirm-order-button">
+        CONFIRM ORDER
+    </button>
+
+    <p id="checkout-message"></p>
+</div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="cart.js"></script>
+
+</body>
+</html> 

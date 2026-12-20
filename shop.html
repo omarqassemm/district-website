@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DISTRICT | Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navigation">
+            <a href="index.html">HOME</a>
+            <a href="shop.html">SHOP</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="account.html">MY ACCOUNT</a>
+
+            <a href="index.html" class="logo">
+                <img src="images/district-logo.png" alt="DISTRICT">
+            </a>
+
+            <a href="cart.html" class="cart-icon">CART</a>
+        </nav>
+    </header>
+
+    <!-- SHOP INTRO -->
+    <section class="shop-intro">
+        <h1>THE DISTRICT COLLECTION</h1>
+        <p>Discover the pieces that define your style.</p>
+    </section>
+
+    <!-- SHOP CONTROLS -->
+    <section class="shop-section">
+
+        <div class="shop-controls">
+
+            <div class="category-filters">
+                <button class="filter-button active" data-category="all">ALL</button>
+                <button class="filter-button" data-category="sweatshirt">SWEATSHIRTS</button>
+                <button class="filter-button" data-category="jacket">JACKETS</button>
+                <button class="filter-button" data-category="pants">PANTS</button>
+                <button class="filter-button" data-category="hoodie">HOODIES</button>
+                <button class="filter-button" data-category="accessories">ACCESSORIES</button>
+                <button class="filter-button" data-category="underwear">UNDERWEAR</button>
+                <button class="filter-button" data-category="socks">SOCKS</button>
+            </div>
+
+            <input
+                type="text"
+                id="shop-search"
+                placeholder="Search products..."
+            >
+
+            <select id="shop-sort">
+                <option value="featured">FEATURED</option>
+                <option value="low-high">PRICE: LOW TO HIGH</option>
+                <option value="high-low">PRICE: HIGH TO LOW</option>
+            </select>
+
+        </div>
+
+        <!-- PRODUCTS -->
+        <div class="products-grid" id="shop-products">
+
+        </div>
+
+        <p id="no-products" style="display:none;">
+            No products found.
+        </p>
+
+    </section>
+
+    <script src="shop.js"></script>
+
+</body>
+</html>
